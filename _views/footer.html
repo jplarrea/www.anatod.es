@@ -1,7 +1,15 @@
 <footer class="site-footer">
   <div class="container">
     <div class="row gy-4 footer-main">
-      <div class="col-lg-5"><a class="footer-brand" href="<?=anatodSeoEscape(anatodPageUrl('/'));?>" aria-label="<?=htmlspecialchars(_l('anatod, inicio'), ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');?>"><img src="https://d138vzth4rmzi0.cloudfront.net/logo_anatod_min.png" alt="<?=htmlspecialchars(_l('anatod'), ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');?>" width="124" height="56"></a><p><span class="copy-fragment"><?=htmlspecialchars(_l('Software de gestión para ISP.'), ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');?></span><br><span class="copy-fragment"><?=htmlspecialchars(_l('Todos tus servicios. Un equipo a tu lado.'), ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');?></span></p><span class="footer-since"><?=htmlspecialchars(_l('Desarrollamos tecnología propia desde 2015.'), ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');?></span></div>
+      <div class="col-lg-5"><a class="footer-brand" href="<?=anatodSeoEscape(anatodPageUrl('/'));?>" aria-label="<?=htmlspecialchars(_l('anatod, inicio'), ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');?>"><img src="https://d138vzth4rmzi0.cloudfront.net/logo_anatod_min.png" alt="<?=htmlspecialchars(_l('anatod'), ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');?>" width="124" height="56"></a><p><span class="copy-fragment"><?=htmlspecialchars(_l('Software de gestión para ISP.'), ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');?></span><br><span class="copy-fragment"><?=htmlspecialchars(_l('Todos tus servicios. Un equipo a tu lado.'), ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');?></span></p>
+        <span class="footer-since"><?=htmlspecialchars(_l('Desarrollamos tecnología propia desde 2015.'), ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');?></span>
+        <br>
+        <?php if (($domain ?? '') === 'anatod.com.ar'){ ?>
+          <span class="footer-since">anatod Argentina SRL</span>
+         <?php }else { ?>
+          <span class="footer-since">anatod LLC</span>
+        <?php } ?>
+      </div>
       
       <div class="col-6 col-md-4 col-lg-2">
         <h2><?=htmlspecialchars(_l('anatod ®'), ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');?></h2>
